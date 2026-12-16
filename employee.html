@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        let name="Jayasri";
+        let age=18;
+        console.log(`My name is ${name} and my age is ${age}`);
+        const students=["Arun","Kumar","Ravi"];
+        const [first,second,third]=students;
+        console.log(first);
+        console.log(second);
+        console.log(third);
+        const employee={
+            name:"Jayasri",
+            age:18,
+            city:"Virudhunagar"
+        }
+        console.log(employee.name);
+        console.log(employee.age);
+        console.log(employee.city);
+        const numbers=[10,20,30,40,50];
+        const numbers2=[...numbers,60,70,80];
+        console.log(numbers2);
+        const employeee={
+            name:"Jayasri",
+            role:"developer"
+        };
+        const updateemployee={
+            ...employee,
+            salary:50000
+        }
+        console.log(updateemployee);
+    </script>
+</body>
+</html>

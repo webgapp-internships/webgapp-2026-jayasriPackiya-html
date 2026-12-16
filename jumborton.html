@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Jumbordon</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
 </head>
 <body>
@@ -30,6 +30,26 @@
     </a>
 </div>
 
+<div class="dropdown" style="position: relative; display: inline-block;">
+
+  <button class="btn btn-secondary dropdown-toggle"
+          type="button"
+          data-toggle="dropdown">
+    Cricket Formats
+  </button>
+
+  <div class="dropdown-menu"
+       style="top: 100%; left: 0; right: auto; bottom: auto;">
+    <a class="dropdown-item" href="#">Test Cricket</a>
+    <a class="dropdown-item" href="#">ODI</a>
+    <a class="dropdown-item" href="#">T20</a>
+    <a class="dropdown-item" href="#">IPL</a>
+  </div>
+
+</div>
+
+
+
 <ul class="list-group">
     <li class="list-group-item">🏏 Top Run Scorer - Virat Kohli</li>
     <li class="list-group-item">🔥 Best Opener - Rohit Sharma</li>
@@ -39,7 +59,138 @@
 </ul>
 
 
+<div class="container mt-3">
+  <p>
+    <button class="btn btn-primary" data-toggle="collapse" data-target="#batters">
+      Batters
+    </button>
+
+    <button class="btn btn-success" data-toggle="collapse" data-target="#bowlers">
+      Bowlers
+    </button>
+
+    <button class="btn btn-dark" data-toggle="collapse" data-target="#scorecard">
+      Scorecard
+    </button>
+  </p>
+
+  <div class="row">
+
+    <div class="col-md-4">
+      <div class="collapse" id="batters">
+        <div class="card card-body">
+          <h5>Batters</h5>
+          Virat Kohli<br>
+          Rohit Sharma<br>
+          Shubman Gill
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="collapse" id="bowlers">
+        <div class="card card-body">
+          <h5>Bowlers</h5>
+          Jasprit Bumrah<br>
+          Mohammed Shami<br>
+          Kuldeep Yadav
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="collapse" id="scorecard">
+        <div class="card card-body">
+          <h5>Scorecard</h5>
+          India: 240/6<br>
+          Australia: 230/10<br>
+          Result: India Won
+        </div>
+      </div>
+    </div>
+
+  </div>
 </div>
+</div>
+</div>
+
+    </div>
+  </div>
+</div>
+<h5>India Cricket Team - Player Performance</h5>
+
+<p>Virat Kohli - 90%</p>
+<div class="progress mb-3">
+  <div class="progress-bar bg-success" role="progressbar"
+       style="width: 90%" aria-valuenow="90"
+       aria-valuemin="0" aria-valuemax="100">
+    90%
+  </div>
+</div>
+
+<p>Rohit Sharma - 85%</p>
+<div class="progress mb-3">
+  <div class="progress-bar bg-info" role="progressbar"
+       style="width: 85%" aria-valuenow="85"
+       aria-valuemin="0" aria-valuemax="100">
+    85%
+  </div>
+</div>
+
+<p>Jasprit Bumrah - 95%</p>
+<div class="progress mb-3">
+  <div class="progress-bar bg-warning" role="progressbar"
+       style="width: 95%" aria-valuenow="95"
+       aria-valuemin="0" aria-valuemax="100">
+    95%
+  </div>
+</div>
+
+<p>Shubman Gill - 80%</p>
+<div class="progress mb-3">
+  <div class="progress-bar bg-danger" role="progressbar"
+       style="width: 80%" aria-valuenow="80"
+       aria-valuemin="0" aria-valuemax="100">
+    80%
+  </div>
+</div>
+
+<!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-toggle="modal" data-target="#staticBackdrop">
+  View Team Achievements
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="staticBackdrop" data-backdrop="static" data-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title" id="staticBackdropLabel">
+          India Cricket Achievements
+        </h5>
+        <button type="button" class="close" data-dismiss="modal">
+          <span>&times;</span>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <h6>Major Tournament Wins</h6>
+        <p>1983 - ODI World Cup</p>
+        <p>2007 - T20 World Cup</p>
+        <p>2011 - ODI World Cup</p>
+        <p>2024 - T20 World Cup</p>
+        <hr>
+        <p>India has achieved great success in international cricket.</p>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">
+          Close
+        </button>
+      </div>
+
 
 </div>
 
