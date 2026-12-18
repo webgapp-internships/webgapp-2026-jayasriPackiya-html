@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Details</title>
+</head>
+<body>
+    <script>
+        const employees = [
+            {name:"John", salary:22000},
+            {name:"David", salary:32000},
+            {name:"Michael", salary:45000},
+            {name:"Emily", salary:28000}
+        ];
+
+        
+        const names = employees.map(emp=>emp.name);
+        console.log("Employee Names:", names);
+
+        const salaryfilter = employees.filter(emp=>emp.salary > 25000);
+        console.log("Salary Filter:", salaryfilter);
+
+        // 3. Calculate total employee salary
+        const total = employees.reduce((sum, emp)=>sum+emp.salary, 0);
+        console.log("Total Salary:", total);
+
+        // 4. Create a new employee using spread operator
+        const newemployee = {...employees[0], salary:50000};
+        console.log("New Employee:", newemployee);
+
+        // 5. Display employee details using destructuring
+        const {name, salary} = employees[0];
+        console.log("Name:", name);
+        console.log("Salary:", salary);
+    </script>
+</body>
+</html>

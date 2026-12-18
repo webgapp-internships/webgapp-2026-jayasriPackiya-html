@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function getEmployee(callback)
+        {
+            console.log("Fetching employee details");
+            let employee={
+                id:1,
+                name:"Jayasri",
+                role:"Developer"
+            }
+            callback(employee,company="webgapp");
+        }
+        getEmployee((employee,company)=>{
+            console.log("Employee name",employee.name);
+            console.log("Employee role",employee.role);
+            console.log("Company",company);
+        });
+    </script>
+</body>
+</html>

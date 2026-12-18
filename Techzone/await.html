@@ -1,0 +1,29 @@
+<!-- Waits for a Promise to settle before continuing that async function -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Await</title>
+</head>
+<body>
+    <script>
+    function getData() {
+    return new Promise(resolve => {
+        setTimeout(() => {
+            resolve("Data received");
+        }, 2000);
+    });
+}
+
+async function displayData() {
+
+    const result = await getData();
+
+    console.log(result);
+}
+
+displayData();
+</script>
+</body>
+</html>
